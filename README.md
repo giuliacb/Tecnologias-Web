@@ -1,4 +1,4 @@
-# web
+# Web
 Repositório da diciplina tecnologias web
 # Repositório da Disciplina Tecnologias Web
 
